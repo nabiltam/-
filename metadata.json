@@ -1,0 +1,7 @@
+{
+  "name": "Al Shams - My Religious Companion",
+  "description": "A comprehensive Islamic application featuring daily Azkar, Quran progress tracking, and an interactive Tasbeeh counter, styled in a beautiful deep red theme.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
